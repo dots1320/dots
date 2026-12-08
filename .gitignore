@@ -1,0 +1,23 @@
+# Build output
+target/
+
+# Compiled classes and packages
+*.class
+*.jar
+*.war
+
+# Logs and JVM crash files
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
